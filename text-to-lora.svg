@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="text-to-lora — animated doodle">
+
+  <g stroke="#111111" stroke-width="3">
+    <rect x="60" y="130" width="200" height="26" rx="8" fill="#b197fc"/>
+    <rect x="60" y="96" width="200" height="26" rx="8" fill="#74c0fc"/>
+    <rect x="60" y="62" width="200" height="26" rx="8" fill="#6aefd0"/>
+    <rect x="60" y="28" width="200" height="26" rx="8" fill="#ffd477"/>
+  </g>
+  <g>
+    <rect x="228" y="96" width="62" height="26" rx="8" fill="#ff8796" stroke="#111111" stroke-width="3">
+      <animate attributeName="x" values="228;196;228" dur="2.6s" repeatCount="indefinite"/></rect>
+    <text x="252" y="114" font-family="sans-serif" font-size="12" font-weight="bold" fill="#111111" text-anchor="middle">LoRA
+      <animate attributeName="x" values="252;220;252" dur="2.6s" repeatCount="indefinite"/></text>
+  </g>
+  <path d="M90 178 Q160 160 230 178" fill="none" stroke="#111111" stroke-width="3" stroke-linecap="round">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/></path>
+</svg>
